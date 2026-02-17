@@ -1,0 +1,38 @@
+# Sentenças de Exemplo para Processamento de NLP
+## Desafio DIO - PDF Chatbot
+
+### Sentenças sobre Inteligência Artificial
+A inteligência artificial é transformando a forma como trabalhamos e nos comunicamos.
+Os algoritmos de machine learning permitem que os sistemas aprendam com dados sem serem explicitamente programados.
+Redes neurais artificiais foram inspiradas na estrutura do cérebro humano.
+O aprendizado profundo revolucionou campos como visão computacional e processamento de linguagem natural.
+
+### Sentenças sobre Processamento de Dados
+O processamento de dados em tempo real exige infraestrutura robústa e escalável.
+Bancas de dados distribuidos melhoram a disponibilidade e tolerância a falhas.
+ETL (Extract, Transform, Load) é essencial para pipelines de dados.
+Normalização de dados reduz ruído e melhora a qualidade da análise.
+
+### Sentenças sobre Busca Vetorial
+Embeddings são representações numéricas de palavras e documentos em espaço vetorial.
+Similaridade de cosseno é uma métrica popular para medir distância entre vetores.
+Índices de busca vetorial como FAISS permitem recuperação rápida em grandes conjuntos de dados.
+Word2Vec e GloVe são modelos clássicos de geração de embeddings.
+
+### Sentenças sobre Modelos de Linguagem
+Transformers revolucionaram o processamento de linguagem natural com atenção em paralelo.
+BERT permite capturar contexto bidirecional em textos.
+GPT demonstrou a efetívidade de treinamento em larga escala com dados não supervisionados.
+Fine-tuning de modelos pré-treinados reduz tempo e custo de treinamento.
+
+### Sentenças sobre Cloud Computing
+Microsoft Azure oferece serviços de IA e machine learning integrados.
+Container Docker facilita a entrega e deployment de aplicações em nuvem.
+Serverless computing permite executação de código sem gerenciar infraestrutura.
+Orquestração de containers com Kubernetes melhora escalabilidade e gerenciamento.
+
+### Sentenças sobre DevOps
+CI/CD (Continuous Integration/Continuous Deployment) acelera o ciclo de desenvolvimento.
+Git permite controle de versão eficiente e colaboração entre desenvolvedores.
+Teste automático é crucial para manter qualidade de código em escala.
+Monitoramento e observabilidade são fundamentais para produção.
